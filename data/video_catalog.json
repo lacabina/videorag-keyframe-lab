@@ -1,0 +1,32 @@
+[
+  {
+    "video_id": "vid-101",
+    "title": "Bike Chain Replacement Basics",
+    "frames": [
+      {"frame_id": 10, "info_score": 0.62, "tags": ["bike", "tool", "chain"]},
+      {"frame_id": 24, "info_score": 0.83, "tags": ["bike", "chain", "safety"]},
+      {"frame_id": 40, "info_score": 0.55, "tags": ["cleaning", "tool"]},
+      {"frame_id": 52, "info_score": 0.77, "tags": ["bike", "assembly", "repair"]}
+    ]
+  },
+  {
+    "video_id": "vid-204",
+    "title": "Fixing Home WiFi Router Wiring",
+    "frames": [
+      {"frame_id": 8, "info_score": 0.66, "tags": ["wiring", "repair", "safety"]},
+      {"frame_id": 16, "info_score": 0.58, "tags": ["tool", "wiring"]},
+      {"frame_id": 27, "info_score": 0.72, "tags": ["screen", "software", "bug"]},
+      {"frame_id": 36, "info_score": 0.49, "tags": ["assembly", "repair"]}
+    ]
+  },
+  {
+    "video_id": "vid-305",
+    "title": "Quick Kitchen Prep for Noodle Soup",
+    "frames": [
+      {"frame_id": 12, "info_score": 0.75, "tags": ["kitchen", "recipe", "cleaning"]},
+      {"frame_id": 22, "info_score": 0.63, "tags": ["kitchen", "tool"]},
+      {"frame_id": 31, "info_score": 0.57, "tags": ["recipe", "assembly"]},
+      {"frame_id": 48, "info_score": 0.52, "tags": ["kitchen", "safety"]}
+    ]
+  }
+]
